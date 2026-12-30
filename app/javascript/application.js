@@ -1,3 +1,8 @@
-// Configure your import map in config/importmap.rb. Read more: https://github.com/rails/importmap-rails
 import "@hotwired/turbo-rails"
+import "jquery"        // must come before Fomantic
+import "fomantic-ui"
 import "controllers"
+
+document.addEventListener("turbo:load", () => {
+  window.jQuery(".ui.dropdown").dropdown()
+})

@@ -25,7 +25,7 @@ development:
   database: real_app_development
   host: localhost
   username: postgres
-  password: 1994
+  password: <%= ENV["DB_PASSWORD"] %>
 
   # The specified database role being used to connect to PostgreSQL.
   # To create additional roles in PostgreSQL see `$ createuser --help`.
